@@ -18,7 +18,7 @@ Batch files begin with a single header line that includes the [Core](https://git
 
 After the 
 
-Here is an example batch file:
+## Example Batch File
 ```
 smashultimate slambana 112
 >Winners Quarters
