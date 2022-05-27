@@ -14,9 +14,9 @@ Batch generation was introduced to assist with generating thumbnails for larger 
 
 
 ## Batch File Format
-Batch files consist of a single header line that includes the Core and Template to use, as well as the event number of the 
+Batch files consist of a single header line that includes the Core and Template to use, as well as the event number of the tournament.
 
-Here is an example batch file: _(not including every match from the actual tournament for brevity's sake)_
+Here is an example batch file:
 ```
 smashultimate slambana 112
 >Winners Quarters
@@ -38,3 +38,4 @@ smashultimate slambana 112
 :[Cyber]
 :[JVL | SweatyLemons]
 ```
+(the example doesn't include every match from the actual tournament for brevity's sake)
