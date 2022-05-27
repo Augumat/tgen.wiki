@@ -14,7 +14,9 @@ Batch generation was introduced to assist with generating thumbnails for larger 
 
 
 ## Batch File Format
-Batch files consist of a single header line that includes the [Core](https://github.com/Augumat/tgen/wiki#cores) and [Template](https://github.com/Augumat/tgen/wiki#templates) to use, as well as the event number of the tournament.
+Batch files begin with a single header line that includes the [Core](https://github.com/Augumat/tgen/wiki#cores) and [Template](https://github.com/Augumat/tgen/wiki#templates) to use, as well as the event number of the tournament.
+
+After the 
 
 Here is an example batch file:
 ```
@@ -39,3 +41,5 @@ smashultimate slambana 112
 :[JVL | SweatyLemons]
 ```
 (the example doesn't include every match from the actual tournament for brevity's sake)
+
+Technically, the parser ignores newlines/tabs/spaces at the ends of each chunk of information (between the separators `>` `:` `,` ), so the entire batch file could be written in one line.  Formatting it this way seems to be the simplest and easiest to look at in my opinion, although you can feel free to change it up if you have a different workflow or even if you were generating these template files automatically with a tool you made.
