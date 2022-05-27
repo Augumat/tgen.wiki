@@ -3,15 +3,31 @@ Welcome to the wiki for Aug's Thumbnail Generator!
 # Interface Overview
 stub
 
+
+
+# Directory Structure
+stub
+
+
+
 # Cores
 stub
+
+## Anatomy of a Core
+stub
+
+
 
 # Templates
 stub
 
+## Anatomy of a Template
+stub
+
+
+
 # Batch Files
 Batch generation was introduced to assist with generating thumbnails for larger events where there are large numbers of matches to iterate through.  To use this feature, create a batch file with your text editor of choice and drag the file into the _Batch Generation_ area in the bottom right corner of the interface.
-
 
 ## Batch File Format
 Batch files begin with a single header line that includes the [Core](https://github.com/Augumat/tgen/wiki#cores) and [Template](https://github.com/Augumat/tgen/wiki#templates) to use, as well as the event number of the tournament.
