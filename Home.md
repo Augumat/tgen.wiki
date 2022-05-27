@@ -14,7 +14,7 @@ Batch generation was introduced to assist with generating thumbnails for larger 
 
 
 ## Batch File Format
-Batch files consist of a single header line that includes the Core and Template to use, as well as the event number of the tournament.
+Batch files consist of a single header line that includes the [Core](https://github.com/Augumat/tgen/wiki#cores) and [Template](https://github.com/Augumat/tgen/wiki#templates) to use, as well as the event number of the tournament.
 
 Here is an example batch file:
 ```
