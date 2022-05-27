@@ -1,13 +1,13 @@
-# Welcome to the wiki for Aug's Thumbnail Generator!
+Welcome to the wiki for Aug's Thumbnail Generator!
 
-## Interface Overview
+# Interface Overview
 stub
 
-## Cores
+# Cores
 stub
 
-## Templates
+# Templates
 stub
 
-## Batch Files
+# Batch Files
 stub
