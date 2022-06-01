@@ -8,7 +8,7 @@ After the
 
 ## Example Batch File
 ```
-smashultimate slambana 112
+smash_ultimate slambana 112
 
 >Winners Quarters
 :JVL | SweatyLemons,lucina,1
