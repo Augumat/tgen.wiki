@@ -9,21 +9,27 @@ After the
 ## Example Batch File
 ```
 smashultimate slambana 112
+
 >Winners Quarters
 :JVL | SweatyLemons,lucina,1
 :Isohel,link,?
+
 >Winners Round 2
 :[Isohel]
 :Rogue Juan,metaknight,?
+
 >Losers Finals
 :Cyber,olimar,1
 :[JVL | SweatyLemons]
+
 >Winners Semis
 :underdogg,snake,2
 :VALKYRIE,cloud,1
+
 >Losers Eighths
 :[Isohel]
 :CSS | Kief,ken,1
+
 >Winners Semis
 :[Cyber]
 :[JVL | SweatyLemons]
