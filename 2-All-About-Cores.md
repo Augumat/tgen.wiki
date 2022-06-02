@@ -3,6 +3,6 @@ stub
 # Distributable Core Files
 stub
 
-These files are created to cut down on load times and make it easier to share Cores and Templates once you're happy with their outputs.
+These files are created to cut down on load times and make it easy to archive or share Cores once you're happy with how they look.
 
 stub
