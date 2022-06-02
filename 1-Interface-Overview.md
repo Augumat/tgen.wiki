@@ -35,7 +35,7 @@ This button will attempt to rebuild and reload all Cores and Templates from thei
 
 **Please note that reloading assets will NOT overwrite any existing `.core` and `.template` files with duplicate names!** 
 
-If you want to start editing a Core or Template, make sure you delete or rename the old `.core` or `.template` file first. See [All About Cores]() or [All About Templates]() for more information about these files.
+If you want to start editing a Core or Template, make sure you delete or rename the old `.core` or `.template` file first. See [All About Cores](https://github.com/Augumat/tgen/wiki/2-All-About-Cores#distributable-core-files) or [All About Templates](https://github.com/Augumat/tgen/wiki/2-All-About-Templates#distributable-template-files) for more information about these files.
 
 ***
 
