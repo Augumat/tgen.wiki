@@ -2,7 +2,7 @@
 Batch generation was introduced to assist with generating thumbnails for larger events where there are large numbers of matches to iterate through.  To use this feature, create a batch file with your text editor of choice and drag the file into the _Batch Generation_ area in the bottom right corner of the interface.
 
 ## Batch File Format
-Batch files begin with a single header line that includes the folder or blob file (`.core` or `.template`) of one [Core](https://github.com/Augumat/tgen/wiki/All-About-Cores) and one [Template](https://github.com/Augumat/tgen/wiki/All-About-Templates), as well as the event number of the tournament.
+Batch files begin with a single header line that includes the folder or blob file ( `.core` or `.template` ) of one [Core](https://github.com/Augumat/tgen/wiki/All-About-Cores) and one [Template](https://github.com/Augumat/tgen/wiki/All-About-Templates), as well as the event number of the tournament.
 
 After the 
 
