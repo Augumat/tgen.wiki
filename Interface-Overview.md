@@ -1,5 +1,8 @@
 ![](stub)
 
+# Topbar
+The topbar of the window simply has a Help button that links to this wiki and a button to close the window.
+
 
 
 # Format Selection
