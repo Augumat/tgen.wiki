@@ -1,6 +1,6 @@
 ### Welcome to the tgen wiki!
 
-If you ever;
+If you ever ...
 - encounter any bugs
 - are confused by any of the explanations on this wiki
 - have feature suggestions
