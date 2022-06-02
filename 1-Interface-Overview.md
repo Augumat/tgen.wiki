@@ -19,14 +19,14 @@ The generator will attempt to remember the Core and Template you had selected wh
 ## Core Selection
 Use this dropdown box to select which Core to use when rendering the current thumbnail. Cores refer to the list of fighters that a player can choose along with their names, alternate costumes, and icons. These assets are also used to list options in the [Player Information](https://github.com/Augumat/tgen/wiki/1-Interface-Overview#players) section.
 
-To read more about Cores and how you can create your own, click here: [All About Cores](https://github.com/Augumat/tgen/wiki/2-All-About-Cores)
+See [All About Cores](https://github.com/Augumat/tgen/wiki/2-All-About-Cores) to learn how you can create your own. 
 
 Type into the box while it's selected to narrow the results or use the up and down arrow keys to navigate the current list of options.
 
 ## Template Selection
 Use this dropdown box to select which Template to use when rendering the current thumbnail. Templates refer to the way that the assets from the current Core are arranged and layered.  Templates can also specify custom fonts to be used when drawing each separate text line.
 
-To read more about Templates and how you can create your own, click here: [All About Templates](https://github.com/Augumat/tgen/wiki/3-All-About-Templates)
+See [All About Templates](https://github.com/Augumat/tgen/wiki/3-All-About-Templates) to learn how you can create your own.
 
 Type into the box while it's selected to narrow the results or use the up and down arrow keys to navigate the current list of options.
 
