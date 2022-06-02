@@ -1,8 +1,5 @@
 ![](stub)
 
-# Interface Overview
-stub
-
 
 
 # Format Selection
