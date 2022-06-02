@@ -14,7 +14,7 @@ This section deals with setting the framework that the player information in the
 
 If there isn't at least 1 valid Core and at least 1 valid Template, you will not be able to generate a thumbnail and the rest of the interface will remain locked.
 
-The generator will attempt to remember the Core and Template you had selected when you last closed the program and automatically select those the next time it opens.  If you delete the `settings` file in the root directory or launch for the first time, it will default to the first Core and first Template that are loaded from the filesystem.
+The generator will attempt to remember the Core and Template you had selected when you last closed the program and automatically select those the next time it opens.  If you are launching the app for the first time or if you deleted the `settings` file in the root directory, it will default to the first Core and first Template that are loaded from the filesystem.
 
 ## Core Selection
 Use this dropdown box to select which Core to use when rendering the current thumbnail. Cores refer to the list of fighters that a player can choose along with their names, alternate costumes, and icons. These assets are also used to list options in the [Player Information](https://github.com/Augumat/tgen/wiki/1-Interface-Overview#players) section.
@@ -31,11 +31,11 @@ See [All About Templates](https://github.com/Augumat/tgen/wiki/3-All-About-Templ
 Type into the box while it's selected to narrow the results or use the up and down arrow keys to navigate the current list of options.
 
 ## Reload Assets Button
-This button will attempt to rebuild and reload all Cores and Templates from their respective folders. This button is meant to enable quick prototyping of new cores and templates.
-
-A 
+This button will attempt to rebuild and reload all Cores and Templates from their respective folders. This button is meant to enable quick prototyping of new cores and templates, as you can easily edit files in the source folder before switching to the app and using the reload button without having to close and reopen the program.
 
 **Please note that reloading assets will NOT overwrite any existing `.core` and `.template` files with duplicate names!** 
+
+If you want to start editing a Core or Template, make sure you delete or rename the old `.core` or `.template` file first. See [All About Cores]() or [All About Templates]() for more information about these files.
 
 ***
 
