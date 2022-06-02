@@ -5,29 +5,37 @@
 # Topbar
 The topbar of the window simply has a Help button that links to this wiki and a button to close the window.
 
+This may change in the future, but for now that should be sufficient.
+
 ***
 
 # Format Selection
-This is the plac
+This section deals with setting the framework that the player information in the next section will be rendered into.
+
+If there isn't at least 1 valid Core and at least 1 valid Template, you will not be able to generate a thumbnail and the rest of the interface will remain locked.
+
+The generator will attempt to remember the Core and Template you had selected when you last closed the program and automatically select those the next time it opens.  If you delete the `settings` file in the root directory or launch for the first time, it will default to the first Core and first Template that are loaded from the filesystem.
 
 ## Core Selection
-Use this dropdown box to select which Core to use when rendering the current thumbnail. Cores refer to the list of fighters that a player can choose along with their names, alternate costumes, and icons. These assets are also used in the [Player Information](https://github.com/Augumat/tgen/wiki/1)-Interface-Overview#players) section.
+Use this dropdown box to select which Core to use when rendering the current thumbnail. Cores refer to the list of fighters that a player can choose along with their names, alternate costumes, and icons. These assets are also used to list options in the [Player Information](https://github.com/Augumat/tgen/wiki/1-Interface-Overview#players) section.
+
+To read more about Cores and how you can create your own, click here: [All About Cores](https://github.com/Augumat/tgen/wiki/2-All-About-Cores)
 
 Type into the box while it's selected to narrow the results or use the up and down arrow keys to navigate the current list of options.
-
-To read more about Cores and how you can create your own, click [HERE](https://github.com/Augumat/tgen/wiki/2)-All-About-Cores).
 
 ## Template Selection
-Use this dropdown box to select which Template to use when rendering the current thumbnail.
+Use this dropdown box to select which Template to use when rendering the current thumbnail. Templates refer to the way that the assets from the current Core are arranged and layered.  Templates can also specify custom fonts to be used when drawing each separate text line.
+
+To read more about Templates and how you can create your own, click here: [All About Templates](https://github.com/Augumat/tgen/wiki/3-All-About-Templates)
 
 Type into the box while it's selected to narrow the results or use the up and down arrow keys to navigate the current list of options.
 
-To read more about Templates and how you can create your own, click [HERE](https://github.com/Augumat/tgen/wiki/3)-All-About-Templates).
-
 ## Reload Assets Button
-This button will attempt to rebuild and reload all cores and templates from their respective folders. This button is meant to enable quick prototyping of new cores and templates.
+This button will attempt to rebuild and reload all Cores and Templates from their respective folders. This button is meant to enable quick prototyping of new cores and templates.
 
-**Please note that this will overwrite any existing `.core` and `.template` files with duplicate names!** 
+A 
+
+**Please note that reloading assets will NOT overwrite any existing `.core` and `.template` files with duplicate names!** 
 
 ***
 
