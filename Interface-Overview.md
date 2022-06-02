@@ -1,28 +1,50 @@
-Welcome to the wiki for Aug's Thumbnail Generator!
+![](stub)
 
 # Interface Overview
 stub
 
 
 
-# Directory Structure
+# Format Selection
+stub
+
+## Core Selection
+stub
+
+## Template Selection
 stub
 
 
 
-# Cores
+# Match Information
 stub
 
-## Anatomy of a Core
+## Players
 stub
 
-
-
-# Templates
-stub
-
-## Anatomy of a Template
+## Match & Tournament
 stub
 
 
 
+# Live Preview
+stub
+
+
+
+# Actions
+stub
+
+## Clear Fields
+stub
+
+## Generate
+stub
+
+
+
+# Settings
+stub
+
+# Batch Generation
+stub
