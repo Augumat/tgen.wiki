@@ -15,7 +15,11 @@ Matches include the match designation (Winners Round 1, Losers Semifinals, Grand
 :player tag 2, fighter name, costume id
 ```
 
-Technically, the parser ignores newlines/tabs/spaces at the ends of each chunk of information (between the separators `>` `:` `,` ), so the entire batch file could be written in one line or in whatever other format you see fit so long as it satisfies the basic requirements of
+Additionally, if you want to show that a player used more than one fighter during the set, any fighter name and costume pairs included after the first can be accessed and displayed by a Template using the icon layers. If the Template used by this batch file does not use the icon layer, this information will simply be ignored.
+
+See [All About Templates](https://github.com/Augumat/tgen/wiki/3-All-About-Templates#icon-layers) for more information on how to use icon layers in your Templates.
+
+As a side note, the parser ignores newlines/tabs/spaces at the ends of each chunk of information (between the separators `>` `:` `,` ), so the entire batch file could be written in one line or in whatever other format you find most aesthetically pleasing so long as it fits the bare minimum structure show below.
 
 `>`(match)`:`(tag)`,`(fighter)`,`(costume)`:`(tag)`,`(fighter)`,`(costume)
 
