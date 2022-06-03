@@ -1,15 +1,22 @@
 stub
 
-# Distributable Template Files
+***
+
+# Template Directory Structure
 stub
 
-These files are created to cut down on load times and make it easy to archive or share Templates once you're happy with how they look.
+## Manifest
+stub
 
+## Layers
+stub
+
+## Fonts
 stub
 
 ***
 
-# Builtin Layers
+# Layers
 
 ## Render Layers
 stub
@@ -20,7 +27,12 @@ stub
 ## Text Layers
 stub
 
+## User Defined Layers
+stub
+
 ***
 
-# User Defined Layers
+# Template Blob Files
 stub
+
+These files are created to cut down on load times and make it easy to archive or share Templates once you're happy with how they look.
