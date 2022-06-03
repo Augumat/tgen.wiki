@@ -2,10 +2,10 @@
 Batch generation was introduced to assist with generating thumbnails for larger events where there are large numbers of matches to iterate through.  To use this feature, create a batch file with your text editor of choice and drag the file into the _Batch Generation_ area in the bottom right corner of the interface.
 
 ## Batch File Format
-Batch files begin with a single header line that includes the folder or blob file name for a [Core](https://github.com/Augumat/tgen/wiki/All-About-Cores), a [Template](https://github.com/Augumat/tgen/wiki/All-About-Templates), and the event number of the tournament separated by spaces. If the Template you are using does not use the event number feature then you may simply omit it.
+Batch files begin with a single header line that includes the folder or blob file name for a [Core](https://github.com/Augumat/tgen/wiki/All-About-Cores), a [Template](https://github.com/Augumat/tgen/wiki/All-About-Templates), and the event number of the tournament separated by commas `,`. If the Template you are using does not use the event number feature then you may simply omit it.
 
 ```
-core template number
+core,template,event number
 ```
 
 _Blob files are the `.core` or `.template` files that are generated when the program exits and serve as a compressed format for a full Core or Template. See [All About Cores](https://github.com/Augumat/tgen/wiki/2-All-About-Cores#distributable-core-files) or [All About Templates](https://github.com/Augumat/tgen/wiki/2-All-About-Templates#distributable-template-files) for more information about these files._
@@ -15,8 +15,8 @@ Following the header line is a list of every match to be generated in this batch
 Matches include the match designation (Winners Round 1, Losers Semifinals, Grand Finals, etc.) and the tag, fighter, and costume of both players arranged according to the following format.
 ```
 >match designation
-:player tag 1, fighter name, costume id
-:player tag 2, fighter name, costume id
+:player tag 1,fighter name,costume id
+:player tag 2,fighter name,costume id
 ```
 
 Additionally, if you want to show that a player used more than one fighter during the set, any fighter name and costume pairs included after the first can be accessed and displayed by a Template using the icon layers. If the Template used by this batch file does not use the icon layer, this information will simply be ignored.
@@ -29,7 +29,7 @@ As a side note, the parser ignores newlines/tabs/spaces at the ends of each chun
 
 ## Example Batch File
 ```
-smash_ultimate slambana 112
+smash_ultimate,slambana,112
 
 >Winners Quarters
 :JVL | SweatyLemons,lucina,1
@@ -55,6 +55,5 @@ smash_ultimate slambana 112
 :[Cyber]
 :[JVL | SweatyLemons]
 ```
-(the example doesn't include every match from the actual tournament for brevity's sake)
 
-Formatting it this way seems to be the simplest and easiest to look at in my opinion, although you can feel free to change it up if you have a different workflow or even if you were generating these template files automatically with a tool you made.
+Formatting it this way seems to be the simplest and easiest to look at in my opinion, although you may choose to format it differently to better fit your workflow.
