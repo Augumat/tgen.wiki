@@ -33,30 +33,35 @@ smash_ultimate,slambana,112
 
 >Winners Quarters
 :JVL | SweatyLemons,lucina,1
-:Isohel,link,?
+:Isohel,link,0
 
 >Winners Round 2
-:[Isohel]
-:Rogue Juan,metaknight,?
+:Isohel,link,0
+:Rogue Juan,metaknight,0
 
 >Losers Finals
 :Cyber,olimar,1
-:[JVL | SweatyLemons]
+:JVL | SweatyLemons,lucina,1
 
 >Winners Semis
 :underdogg,snake,2
 :VALKYRIE,cloud,1
 
 >Losers Eighths
-:[Isohel]
+:Isohel,link,0
 :CSS | Kief,ken,1
 
 >Winners Semis
-:[Cyber]
-:[JVL | SweatyLemons]
+:Cyber,pyramythra,1
+:JVL | SweatyLemons,lucina,1
 ```
 
 Formatting it this way seems to be the simplest and easiest to look at in my opinion, although you may choose to format it differently to better fit your workflow.
+
+***
+
+# Error Messages
+stub
 
 ***
 
