@@ -4,6 +4,10 @@ Batch generation was introduced to assist with generating thumbnails for larger 
 ## Batch File Format
 Batch files begin with a single header line that includes the folder or blob file name for a [Core](https://github.com/Augumat/tgen/wiki/All-About-Cores), a [Template](https://github.com/Augumat/tgen/wiki/All-About-Templates), and the event number of the tournament separated by spaces. If the Template you are using does not use the event number feature then you may simply omit it.
 
+```
+core template number
+```
+
 _Blob files are the `.core` or `.template` files that are generated when the program exits and serve as a compressed format for a full Core or Template. See [All About Cores](https://github.com/Augumat/tgen/wiki/2-All-About-Cores#distributable-core-files) or [All About Templates](https://github.com/Augumat/tgen/wiki/2-All-About-Templates#distributable-template-files) for more information about these files._
 
 Following the header line is a list of every match to be generated in this batch.
