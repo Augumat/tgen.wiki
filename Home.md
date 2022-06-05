@@ -15,4 +15,4 @@ If you ever ...
 - are confused by any of the explanations on this wiki
 - or have feature suggestions
 
-... then feel free to [open an Issue](https://github.com/Augumat/tgen/issues) and I'll take a look as soon as I get a chance.
+... then feel free to [open an Issue](https://github.com/Augumat/tgen/issues) and I'll take a look as soon as I get a chance. I want this tool to be as accessible as possible, so any help towards that end is appreciated.
