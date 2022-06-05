@@ -1,6 +1,7 @@
 ### Welcome to the tgen wiki!
 
-Use the sidebar or these links to find the page you need. Everything is labeled and sectioned off in what I hope is a fairly intuitive manner.
+Use the sidebar or these links to find the page you need.
+Everything is labeled and sectioned off in what I hope is a fairly intuitive manner.
 
 1. [Interface Overview](https://github.com/Augumat/tgen/wiki/1-Interface-Overview)
 
@@ -15,4 +16,6 @@ If you ever ...
 - are confused by any of the explanations on this wiki
 - or have feature suggestions
 
-... then feel free to [open an Issue](https://github.com/Augumat/tgen/issues) and I'll take a look as soon as I get a chance. I want this tool to be as accessible as possible, so any help towards that end is appreciated.
+... then feel free to [open an Issue](https://github.com/Augumat/tgen/issues) and I'll take a look as soon as I get a chance.
+
+I want this tool to be as accessible as possible, so any help towards that end is appreciated.
