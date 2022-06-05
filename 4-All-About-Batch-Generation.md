@@ -8,7 +8,7 @@ Batch files begin with a single header line that includes the folder or blob fil
 core,template,event number
 ```
 
-See [All About Cores](https://github.com/Augumat/tgen/wiki/2-All-About-Cores#core-blob-files) and [All About Templates](https://github.com/Augumat/tgen/wiki/3-All-About-Templates#template-blob-files) to learn about both types of blob files.
+See [All About Cores](https://github.com/Augumat/tgen/wiki/2-All-About-Cores#core-blob-files) and [All About Templates](https://github.com/Augumat/tgen/wiki/3-All-About-Templates#template-blob-files) to learn about blob files.
 
 Following the header line is a list of every match to be generated in this batch.
 
