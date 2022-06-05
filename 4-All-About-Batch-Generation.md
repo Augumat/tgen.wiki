@@ -19,8 +19,7 @@ Matches include the match designation (Winners Round 1, Losers Semifinals, Grand
 :player tag 2,fighter name,costume id
 ```
 
-Additionally, if you want to show that a player used more than one fighter during the set, any fighter name and costume pairs included after the first can be accessed and displayed by a Template using the icon layers. If the Template used by this batch file does not use the icon layer, this information will simply be ignored.
-
+Additionally, if you want to show that a player used more than one fighter during the set, any fighter name and costume pairs included after the first can be accessed and displayed by a Template using the icon layers. 
 This is how it would look;
 
 ```
@@ -28,6 +27,8 @@ This is how it would look;
 :player tag 1,fighter name,costume id,fighter name,costume id
 :player tag 2,fighter name,costume id
 ```
+
+If the Template used by this batch file does not use the icon layer, this information will simply be ignored.
 
 See [All About Templates](https://github.com/Augumat/tgen/wiki/3-All-About-Templates#icon-layers) for more information on how to use icon layers in your Templates.
 
