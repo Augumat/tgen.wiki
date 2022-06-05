@@ -1,4 +1,4 @@
-### Welcome to the tgen wiki!
+### Welcome to the TGen wiki!
 
 Use the sidebar or these links to find the page you need.
 Everything is labeled and sectioned off in what I hope is a fairly intuitive manner.
