@@ -1,8 +1,11 @@
 ### Welcome to the tgen wiki!
 
 [1\) Interface Overview](https://github.com/Augumat/tgen/wiki/1-Interface-Overview)
+
 [2\) All About Cores](https://github.com/Augumat/tgen/wiki/2-All-About-Cores)
+
 [3\) All About Templates](https://github.com/Augumat/tgen/wiki/3-All-About-Templates)
+
 [4\) All About Batch Generation](https://github.com/Augumat/tgen/wiki/4-All-About-Batch-Generation)
 
 If you ever ...
