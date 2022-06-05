@@ -61,9 +61,9 @@ Formatting it this way seems to be the simplest and easiest to look at in my opi
 ***
 
 # Error Messages
-stub
+Coming Soon!
 
 ***
 
 # Running Headless
-stub
+Coming Soon!
