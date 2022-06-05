@@ -1,6 +1,8 @@
 ### Welcome to the tgen wiki!
 
-
+[1\) Interface Overview](https://github.com/Augumat/tgen/wiki/1-Interface-Overview)
+[1\) Interface Overview](https://github.com/Augumat/tgen/wiki/1-Interface-Overview)
+[1\) Interface Overview](https://github.com/Augumat/tgen/wiki/1-Interface-Overview)
 
 If you ever ...
 - encounter any bugs
