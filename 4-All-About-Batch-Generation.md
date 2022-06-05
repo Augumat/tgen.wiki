@@ -24,7 +24,7 @@ This is how it would look;
 
 ```
 >match designation
-:player tag 1,fighter name,costume id,fighter name,costume id
+:player tag 1,first fighter name,first costume id,second fighter name,second costume id
 :player tag 2,fighter name,costume id
 ```
 
