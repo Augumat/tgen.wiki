@@ -1,5 +1,7 @@
 ### Welcome to the tgen wiki!
 
+Use the sidebar or these links to find the page you need. Everything is labeled and sectioned off in what I hope is a fairly intuitive manner.
+
 1. [Interface Overview](https://github.com/Augumat/tgen/wiki/1-Interface-Overview)
 
 2. [All About Cores](https://github.com/Augumat/tgen/wiki/2-All-About-Cores)
