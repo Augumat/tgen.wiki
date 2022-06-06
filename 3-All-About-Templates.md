@@ -16,14 +16,13 @@ template_name
   \ ...
 \ manifest.txt
 ```
-
-## Manifest
+## Fonts
 stub
 
 ## Layers
 stub
 
-## Fonts
+## Manifest
 stub
 
 ***
