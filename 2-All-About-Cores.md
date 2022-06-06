@@ -4,11 +4,31 @@ stub
 
 # Core Directory Structure
 
+```
+core_name
+\ fighters
+  \ fighter1
+    \ renders
+      \ render1.png
+      \ render2.png
+      \ ...
+    \ icons
+      \ icon1.png
+      \ icon2.png
+      \ ...
+    \ manifest.txt
+  \ fighter2
+  \ ...
+\ manifest.txt
+```
+
 ## Manifest
-stub
+
 
 ## Fighters
 stub
+
+The `fighters` folder can contain any number of fighters.
 
 ***
 
