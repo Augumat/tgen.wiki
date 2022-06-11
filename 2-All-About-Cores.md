@@ -28,7 +28,20 @@ Some important notes about the directory structure:
 * the number of renders must always match the number of icons
 
 ## Manifest
-The `manifest.txt` file in the root directory should just contain the full name of the Core (this would usually just be the name of the game that it represents)
+The `manifest.txt` file in the root directory should contain the full name of the Core (this would usually just be the name of the game that it represents) followed by a `>` and two numbers representing the width and height of the output thumbnail.
+
+Here are some commonly used dimensions with a 16:9 aspect ratio:
+* 1280x720
+* 1920x1080
+* 2560x1440
+
+This list isn't exhaustive, but I wouldn't recommend going higher or lower than this for file size and quality reasons respectively.
+
+Finally, here is a complete example of what `manifest.txt` could look like for a Smash Ultimate Template.
+```
+SmUsh v1.0
+> 1280 720
+```
 
 ## Fighters
 stub
