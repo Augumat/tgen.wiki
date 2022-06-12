@@ -11,9 +11,10 @@ All images used for Fighter Renders and Icons must be PNGs for quality reasons.
 
 ### Folder Naming
 
-**All folders should use only lowercase letters or numbers (a-z, 0-9) with no spaces or special characters!**
+**All folders should use only lowercase letters or numbers (`a-z`, `0-9`) with no spaces or special characters!**
 
 It is recommended to simply omit any of the excluded characters when creating the folder for a Core or a Fighter.
+
 e.g. `Smash Ultimate` -> `smashultimate` or `Mr. Game & Watch` -> `mrgamewatch`.
 
 ### File Naming
@@ -61,18 +62,18 @@ Renders are the large-form images of each Fighter that are displayed on either s
 All Render images across every Fighter should have the same width and height so the thumbnails that are generated look consistent.
 I would also recommend making sure that every Fighter is facing in the same direction for each one of their Renders for consistency.
 
-As mentioned in 
+All Renders should also follow the naming convention outlined in the [naming conventions](https://github.com/Augumat/tgen/wiki/2-All-About-Cores#naming-conventions) section.
 
 ### Icons
 Icons are small images that represent each Fighter and Costume and are used to easily distinguish between the variants when using the program.
-It is recommended to use 32x32 pixel images for icons, as this is the resolution that is used by default in the generator.
-
-TODO filenames
+It is recommended to use 32x32 pixel images for icons, as this is the resolution that the program will display them at in the interface.
 
 Additionally, a Template can choose to display multiple Fighter icons for a player.
 (if they used multiple Fighters during a single set for example)
 
 Click [here](https://github.com/Augumat/tgen/wiki/3-All-About-Templates#icon-layers) to learn more about icon layers and how you can use them in your own Templates.
+
+If you plan to use Icon layers in your Templates and want to use Fighter icons larger than 32x32 pixels, make sure to use a higher resolution for any included Icon files to avoid ugly upscaling artifacts when the Icons are drawn.
 
 ### Costumes
 stub
