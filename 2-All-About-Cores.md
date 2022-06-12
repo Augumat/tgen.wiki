@@ -1,7 +1,7 @@
 # Overview
 Cores contain all of the assets for each playable character from a specific game.
 
-Cores are separated from Templates so that the many large character render files don't have to be repackaged with each individual Template.
+Cores are separated from Templates so that the large fighter render image files (which there are usually a decent number of, especially when fighters have alternate costumes) don't have to be repackaged with each individual Template.
 
 ***
 
@@ -28,25 +28,14 @@ Some important notes about the directory structure:
 * the number of renders must always match the number of icons
 
 ## Manifest
-The `manifest.txt` file in the root directory should just contain the full name of the Core (this would usually just be the name of the game that it represents) followed by a `>` and two numbers representing the width and height of the output thumbnail.
-
-Here are some commonly used dimensions with a 16:9 aspect ratio:
-* 1280x720
-* 1920x1080
-* 2560x1440
-
-This list isn't exhaustive, but I wouldn't recommend going higher or lower than this for file size and quality reasons respectively.
-
-Finally, here is a complete example of what `manifest.txt` could look like for a Smash Ultimate Template.
-```
-SmUsh v1.0
-> 1280 720
-```
+The `manifest.txt` file in the root directory should just contain the full name of the Core (this would usually just be the name of the game that it represents).
 
 ## Fighters
-Fighters are the 
+Every folder inside of the `fighters` folder represents one playable character that a player could select. I recommend using only the lowercase letters from the fighter's name with no punctuation or symbols, as this. Don't worry about making it look nice, since this folder name isn't how the name will be displayed in the program. The display name for each character is defined in `costumes.txt`, which we will go over in [the next section]().
 
-The `fighters` folder can contain any number of fighters.
+Each one of these folders can contain any number of costumes.
+
+Each 
 
 ## Costumes
 stub
