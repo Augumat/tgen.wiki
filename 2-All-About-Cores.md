@@ -3,7 +3,7 @@ Cores contain all of the assets for each playable Fighter from a specific game.
 
 Cores are separated from Templates so that the large Fighter render image files (which there are usually a decent number of, especially when Fighters have alternate Costumes) don't have to be repackaged with each individual Template.
 
-All images used for Fighter Renders and Icons must be PNGs for quality reasons.
+**All images used for Fighter Renders and Icons must be PNGs for quality reasons.**
 
 ***
 
