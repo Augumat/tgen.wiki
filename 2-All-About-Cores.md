@@ -33,11 +33,15 @@ The `manifest.txt` file in the outermost folder should just contain the full nam
 ## Fighters
 Every folder inside of the `fighters` folder represents one playable Fighter that either of the competing players could select. I recommend using only the lowercase letters from the Fighter's name with no punctuation or symbols. Don't worry about making it look nice, since this folder name isn't how the name will be displayed in the program. The display name for each Fighter is defined in `costumes.txt`, which we will go over in [the next section](https://github.com/Augumat/tgen/wiki/2-All-About-Cores#costumes).
 
-Each one of these folders can contain any number of Costumes.
+Inside each fighter folder is a `renders` folder, an `icons` folder, and a text file called `costumes.txt`.
 
-Each .
+### Renders
+stub
 
-## Costumes
+### Icons
+stub
+
+### Costumes
 stub
 
 ***
