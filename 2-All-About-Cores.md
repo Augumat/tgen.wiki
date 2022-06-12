@@ -28,7 +28,7 @@ Some important notes about the directory structure:
 * the number of renders must always match the number of icons
 
 ## Manifest
-The `manifest.txt` file in the root directory should contain the full name of the Core (this would usually just be the name of the game that it represents) followed by a `>` and two numbers representing the width and height of the output thumbnail.
+The `manifest.txt` file in the root directory should just contain the full name of the Core (this would usually just be the name of the game that it represents) followed by a `>` and two numbers representing the width and height of the output thumbnail.
 
 Here are some commonly used dimensions with a 16:9 aspect ratio:
 * 1280x720
@@ -44,14 +44,16 @@ SmUsh v1.0
 ```
 
 ## Fighters
-stub
+Fighters are the 
+
+The `fighters` folder can contain any number of fighters.
 
 ## Costumes
 stub
-
-The `fighters` folder can contain any number of fighters.
 
 ***
 
 # Core Blob Files
 These files are created to cut down on load times and make it easy to archive or share Cores once you're happy with how they look.
+
+Core Blob files will have the `.tgcore` suffix in their filename.
