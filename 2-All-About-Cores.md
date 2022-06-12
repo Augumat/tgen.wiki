@@ -31,7 +31,7 @@ Some important notes about the directory structure:
 The `manifest.txt` file in the root directory should just contain the full name of the Core (this would usually just be the name of the game that it represents).
 
 ## Fighters
-Every folder inside of the `fighters` folder represents one playable character that a player could select. I recommend using only the lowercase letters from the fighter's name with no punctuation or symbols, as this. Don't worry about making it look nice, since this folder name isn't how the name will be displayed in the program. The display name for each character is defined in `costumes.txt`, which we will go over in [the next section]().
+Every folder inside of the `fighters` folder represents one playable character that a player could select. I recommend using only the lowercase letters from the fighter's name with no punctuation or symbols, as this. Don't worry about making it look nice, since this folder name isn't how the name will be displayed in the program. The display name for each character is defined in `costumes.txt`, which we will go over in [the next section](https://github.com/Augumat/tgen/wiki/2-All-About-Cores#costumes).
 
 Each one of these folders can contain any number of costumes.
 
