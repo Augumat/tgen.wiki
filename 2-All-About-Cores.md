@@ -9,18 +9,15 @@ Cores are separated from Templates so that the large Fighter render image files 
 ```
 corename
 \ fighters
-  \ fighter1
-    \ renders
-      \ render1.png
-      \ render2.png
-      \ ...
-    \ icons
-      \ icon1.png
-      \ icon2.png
-      \ ...
-    \ costumes.txt
-  \ fighter2
-  \ ...
+    \ fightername1
+        \ costumes.txt
+        \ r1.png
+        \ i1.png
+        \ r2.png
+        \ i2.png
+        \ ...
+    \ fightername2
+    \ ...
 \ manifest.txt
 ```
 Some important notes about the folder structure:
