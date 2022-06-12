@@ -3,6 +3,27 @@ Cores contain all of the assets for each playable Fighter from a specific game.
 
 Cores are separated from Templates so that the large Fighter render image files (which there are usually a decent number of, especially when Fighters have alternate Costumes) don't have to be repackaged with each individual Template.
 
+All images used for Fighter Renders and Icons must be PNGs for quality reasons.
+
+***
+
+## Naming Conventions
+
+### Folder Naming
+
+**All folders should use only lowercase letters or numbers (a-z, 0-9) with no spaces or special characters!**
+
+It is recommended to simply omit any of the excluded characters when creating the folder for a Core or a Fighter.
+e.g. `Smash Ultimate` -> `smashultimate` or `Mr. Game & Watch` -> `mrgamewatch`.
+
+### File Naming
+
+Special files like `manifest.txt` and `costumes.txt` must always have the unique name associated with them, since that is how the program identifies them.
+
+Render files should always consist of a prefix `r` and a unique number to identify the Render with.
+
+Icon files should always consist of a prefix `i` and the same number as the Render that the Icon represents.
+
 ***
 
 # Core Folder Structure
@@ -22,25 +43,25 @@ corename
 ```
 Some important notes about the folder structure:
 * there can be any number of Fighters
-* the number of renders must always match the number of icons
+* each Fighter can have any number of Costumes
+* there must be a Render and an Icon image for each Costume
 
 ## Manifest
 The `manifest.txt` file in the outermost folder should just contain the full name of the Core (this would usually just be the name of the game that it represents).
 
 ## Fighters
 Every folder inside of the `fighters` folder represents one playable Fighter that either of the competing players could select.
-I recommend using only the lowercase letters from the Fighter's name with no punctuation or symbols.
-Don't worry about making it look nice, since this folder name isn't how the name will be displayed in the program.
 The display name for each Fighter is defined in `costumes.txt`, which we will go over in [the next section](https://github.com/Augumat/tgen/wiki/2-All-About-Cores#costumes).
 
-Inside each fighter folder is a `renders` folder, an `icons` folder, and a text file called `costumes.txt`.
+Each Fighter folder contains all of the Renders and Icons for that Fighter's Costumes and a text file called `costumes.txt`.
 
 ### Renders
 Renders are the large-form images of each Fighter that are displayed on either side of the thumbnail, usually with one mirrored so it faces the other.
 
-All Render images should be the same size, and 
+All Render images across every Fighter should have the same width and height so the thumbnails that are generated look consistent.
+I would also recommend making sure that every Fighter is facing in the same direction for each one of their Renders for consistency.
 
-TODO filenames
+As mentioned in 
 
 ### Icons
 Icons are small images that represent each Fighter and Costume and are used to easily distinguish between the variants when using the program.
