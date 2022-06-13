@@ -7,13 +7,13 @@ stub
 ```
 template_name
 \ fonts
-  \ font1.ttf
-  \ font2.ttf
-  \ ...
+    \ font1.ttf
+    \ font2.ttf
+    \ ...
 \ layers
-  \ layer1.png
-  \ layer2.png
-  \ ...
+    \ layer1.png
+    \ layer2.png
+    \ ...
 \ manifest.txt
 ```
 ## Fonts
