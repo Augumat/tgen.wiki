@@ -1,4 +1,31 @@
-stub
+# Overview
+Templates describe how the program should arrange and manipulate the match information from the generator and images from the selected Core to generate a thumbnail image.
+
+**All images used for Template Layers must be PNGs for quality reasons.**
+
+***
+
+## Naming Conventions
+
+### Folder Naming
+
+**All folders should use only lowercase letters or numbers (`a-z`, `0-9`) with no spaces or special characters!**
+
+It is recommended to simply omit any of the excluded characters when creating the folder for a Template.
+
+e.g. `House of Paign` -> `houseofpaign`.
+
+### File Naming
+
+TODO: FIX ALL AFTER
+
+There are only 3 different file naming schemes for Cores:
+
+* special files like `manifest.txt` and `costumes.txt` must always have that exact name, since that is how the program identifies them.
+* Render files should always consist of a prefix `r` and a unique number to identify the Render with.
+* Icon files should always consist of a prefix `i` and the same number as the Render that the Icon represents.
+
+The identifying numbers used for Renders and Icons should start at 0 and count up without skipping any entries.
 
 ***
 
