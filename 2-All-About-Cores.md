@@ -19,11 +19,13 @@ e.g. `Smash Ultimate` -> `smashultimate` or `Mr. Game & Watch` -> `mrgamewatch`.
 
 ### File Naming
 
-Special files like `manifest.txt` and `costumes.txt` must always have the unique name associated with them, since that is how the program identifies them.
+There are only 3 different file naming schemes for Cores:
 
-Render files should always consist of a prefix `r` and a unique number to identify the Render with.
+* special files like `manifest.txt` and `costumes.txt` must always have that exact name, since that is how the program identifies them.
+* Render files should always consist of a prefix `r` and a unique number to identify the Render with.
+* Icon files should always consist of a prefix `i` and the same number as the Render that the Icon represents.
 
-Icon files should always consist of a prefix `i` and the same number as the Render that the Icon represents.
+The identifying numbers used for Renders and Icons should start at 0 and count up without skipping any entries.
 
 ***
 
@@ -76,7 +78,23 @@ Click [here](https://github.com/Augumat/tgen/wiki/3-All-About-Templates#icon-lay
 If you plan to use Icon layers in your Templates and want to use Fighter icons larger than 32x32 pixels, make sure to use a higher resolution for any included Icon files to avoid ugly upscaling artifacts when the Icons are drawn.
 
 ### Costumes
-stub
+The `costumes.txt` file contains the display names for each different Costume.
+Each line should contain a single name, with the first line corresponding to Costume 0, the second Costume 1, etc. These names **can** contain special characters and spaces unlike their simplified names used for the folders.
+
+The first Costume (the one associated with the number 0) will be used as the default name and appearance for the Fighter.
+
+Here's an example of what a Fighter folder might look like and what its `costumes.txt` file would look like:
+![b](a)
+```
+Bowser Jr.
+Larry
+Roy
+Wendy
+Iggy
+Morton
+Lemmy
+Ludwig
+```
 
 ***
 
