@@ -84,7 +84,8 @@ Each line should contain a single name, with the first line corresponding to Cos
 The first Costume (the one associated with the number 0) will be used as the default name and appearance for the Fighter.
 
 Here's an example of what a Fighter folder might look like and what its `costumes.txt` file would look like:
-![b](a)
+
+![Example of a Fighter Folder for Bowser Junior](https://github.com/Augumat/tgen/blob/master/wiki/example_fighter_folder.PNG)
 ```
 Bowser Jr.
 Larry
