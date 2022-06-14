@@ -71,6 +71,8 @@ Read more about what Layers can do in the [Layers](https://github.com/Augumat/tg
 ## Ordering
 The `ordering.txt` file describes the order that Layers and assets from the selected Core are drawn to the output thumbnail.
 
+Read through [the next section](https://github.com/Augumat/tgen/wiki/3-All-About-Templates#specifying-the-draw-ordering) to learn how to organize your own Template's ordering.
+
 ***
 
 # Specifying the Draw Ordering
