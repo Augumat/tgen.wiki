@@ -28,7 +28,6 @@ The identifying numbers used for Fonts and Layers should start at 0 and count up
 ***
 
 # Template Folder Structure
-
 ```
 templatename
 \ f0.ttf
@@ -65,7 +64,7 @@ stub
 ## Layer Files
 Each custom Layer's image should be placed here.
 
-Read more about Layers in the [Layers]() section.
+Read more about what Layers can do in the [Layers](https://github.com/Augumat/tgen/wiki/3-All-About-Templates#layers) section.
 
 ## Ordering
 The `ordering.txt` file describes the order that Layers and assets from the selected Core are drawn to the output thumbnail.
@@ -73,8 +72,12 @@ The `ordering.txt` file describes the order that Layers and assets from the sele
 ***
 
 # Specifying the Draw Ordering
+`ordering.txt`
 
 ## Layers
+Each Layer is an image that is drawn on top of all of the previously drawn layers.
+
+Some Layers are built into the generator and can be invoked in the order given in `ordering.txt`.
 
 ### Render Layers
 stub
