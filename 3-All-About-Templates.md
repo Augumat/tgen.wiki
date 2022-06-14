@@ -59,25 +59,33 @@ House of Paign
 > 1280x720
 ```
 
+## Font Files
+stub
+
+## Layer Files
+Each custom Layer's image should be placed here.
+
+Read more about Layers in the [Layers]() section.
+
 ## Ordering
 The `ordering.txt` file describes the order that Layers and assets from the selected Core are drawn to the output thumbnail.
 
-
-
 ***
 
-# Layers
+# Specifying the Draw Ordering
 
-## Render Layers
+## Layers
+
+### Render Layers
 stub
 
-## Icon Layers
+### Icon Layers
 stub
 
-## Text Layers
+### Text Layers
 stub
 
-## User Defined Layers
+### User Defined Layers
 stub
 
 ***
