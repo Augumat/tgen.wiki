@@ -86,8 +86,14 @@ Each Layer is an image that is drawn on top of all of the previously drawn layer
 
 Some Layers are built into the generator and can be invoked in the order given in `ordering.txt`.
 
+Below is a list of each type of Layer that can be used:
+
 ### Render Layers
-stub
+Render Layers 0 and 1 (`r0` and `r1`) use the Fighter Render images of the currently selected Fighter from the currently selected Core.
+
+`r0` refers to player 1, and `r1` refers to player 2.
+
+Additionally, you can specify the location to start drawing the Render using the `:location=` argument
 
 ### Icon Layers
 stub
@@ -101,6 +107,6 @@ stub
 ***
 
 # Template Blob Files
-stub
-
 These files are created to cut down on load times and make it easy to archive or share Templates once you're happy with how they look.
+
+Template Blob files will have the `.tgtemplate` suffix in their filename.
