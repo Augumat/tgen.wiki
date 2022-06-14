@@ -59,7 +59,9 @@ House of Paign
 ```
 
 ## Font Files
-stub
+Each custom Font's `.ttf` (True Type Font) file should be placed here.
+
+Read more about where fonts are used, look to the [Text Layers](https://github.com/Augumat/tgen/wiki/3-All-About-Templates#text-layers) section.
 
 ## Layer Files
 Each custom Layer's image should be placed here.
