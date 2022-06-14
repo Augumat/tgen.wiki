@@ -61,6 +61,9 @@ House of Paign
 ## Font Files
 Each custom Font's `.ttf` (True Type Font) file should be placed here.
 
+Fonts are actually completely optional, if a custom Font isn't specified for a Text Layer it will just use the default raylib font.
+However, if you want to have full control over the look and feel of your Template you're encouraged to include your own Fonts.
+
 Read more about where fonts are used, look to the [Text Layers](https://github.com/Augumat/tgen/wiki/3-All-About-Templates#text-layers) section.
 
 ## Layer Files
@@ -76,7 +79,7 @@ Read through [the next section](https://github.com/Augumat/tgen/wiki/3-All-About
 ***
 
 # Specifying the Draw Ordering
-`ordering.txt`
+`ordering.txt` TODO FINISH
 
 ## Layers
 Each Layer is an image that is drawn on top of all of the previously drawn layers.
