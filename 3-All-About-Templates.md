@@ -46,11 +46,6 @@ All Layer and Font files should be placed in the main folder together.
 ## Manifest
 The `manifest.txt` file in the main folder should contain the full name of the Template (this would usually just be the name of the event that it was made for) followed by a `>` and two numbers representing the width and height of the output thumbnail separated by a lowercase `x`.
 
-## Ordering
-The `ordering.txt` file describes the 
-
-TODO FINISH
-
 Here are some commonly used dimensions with a 16:9 aspect ratio:
 * 1280x720
 * 1920x1080
@@ -60,9 +55,14 @@ This list isn't exhaustive, but I wouldn't recommend going higher or lower than 
 
 Finally, here is a complete example of what `manifest.txt` could look like for a Smash Ultimate Template.
 ```
-Slambana v1.0
+House of Paign
 > 1280x720
 ```
+
+## Ordering
+The `ordering.txt` file describes the order that Layers and assets from the selected Core are drawn to the output thumbnail.
+
+
 
 ***
 
