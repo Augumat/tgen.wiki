@@ -84,43 +84,93 @@ Read through [the next section](https://github.com/Augumat/tgen/wiki/3-All-About
 ## Layers
 Each Layer is an image that is drawn on top of all of the previously drawn layers.
 
-Some Layers are built into the generator and can be invoked in the order given in `ordering.txt`.
+Some Layers are built into the generator and can be invoked in the order given in `ordering.txt`, others are provided by the Template creator.
+
+When using any of the additional arguments that Layers can take they can be provided in any order.
 
 Below is a list of each type of Layer that can be used:
 
 ### Render Layers
-Render Layers 0 and 1 (`r0` and `r1`) use the Fighter Render images of the currently selected Fighter from the currently selected Core.
-
-`r0` refers to player 1, and `r1` refers to player 2.
+Render Layers draw Fighter Renders from the currently selected Core.
+* `r0` draws the Render for the first player's selected Fighter.
+* `r1` draws the Render for the second player's selected Fighter.
 
 Render Layers can also take a number of optional arguments:
-* `location` - 2 integers separated by a comma. This argument determines the position of the top left corner of the Render (BEFORE any mirroring!). If omitted, the Render will be drawn at `0,0`.
-* `mirror` - Just one or two characters, the program will recognize any of `x`, `y`, or `xy`/`yx`. This argument tells the program to mirror this Render image over the listed axis or axes. If omitted, the program will not mirror the Render.
+* `location` - 2 integers separated by a comma. This argument determines the position of the top left corner of the Render (BEFORE any mirroring). If omitted, the Render will be drawn at `0,0`.
+* `mirror` - 1 or 2 characters, the program will recognize any of `x`, `y`, or `xy`/`yx`. This argument tells the program to mirror this Render image over the listed axis or axes. If omitted, the program will not mirror the Render.
 
 ### Icon Layers
-Icon layers 0 and 1 (`i0` and `i1`) draw the Icon of a player's currently selected Fighter.
-
-Just like with Render Layers, `i0` refers to player 1, and `i1` refers to player 2.
+Icon Layers draw Fighter Icons from the currently selected Core.
+* `i0` draws the Icon(s) of the first player's selected Fighter(s).
+* `i1` draws the Icon(s) of the second player's selected Fighter(s).
 
 This Layer can also display multiple Icons per player to indicate that they used multiple different Fighters during the set, but that feature is currently unique to thumbnails generated using a [Batch File](https://github.com/Augumat/tgen/wiki/4-All-About-Batch-Generation).
 
 Icon Layers can also take a number of optional arguments:
-* `location` - 2 integers separated by a comma. This argument determines the position of the top left corner of the Icon(s) (BEFORE any mirroring!). If omitted, the Icon(s) will be drawn at `0,0`.
-* `mirror` - Just one or two characters, the program will recognize any of `x`, `y`, or `xy`/`yx`. This argument tells the program to mirror this Render image over the listed axis or axes. If omitted, the program will not mirror the Render.
+* `location` - 2 integers separated by a comma. This argument determines the position of the top left corner of the Icon(s) (BEFORE any mirroring). If omitted, the Icon(s) will be drawn at `0,0`.
+* `mirror` - 1 or 2 characters, the program will recognize any of `x`, `y`, or `xy`/`yx`. This argument tells the program to mirror this Render image over the listed axis or axes. If omitted, the program will not mirror the Render.
 * `direction` - 1 character, either `u` for up, `d` for down, `l` for left, and `r` for right. This makes lists of multiple icons grow in the specified direction instead of horizontally. If this argument is omitted, the icon list will grow to the right.
 * `padding` - 1 integer. This is the number of pixels to insert inbetween each icon when there are multiple icons to display. If omitted, this will default to 1.
 
 ### Text Layers
-stub
+Text Layers draw text from the editor.
+* `t0` draws the first player's tag.
+* `t1` draws the second player's tag.
+* `t2` draws the first player's character's display name.
+* `t3` draws the second player's character's display name.
+* `t4` draws the event title and number.
+* `t5` draws the match designation.
+
+Text Layers can also take a number of optional arguments:
+* `location` - 2 integers separated by a comma. This argument determines the text's starting position. If omitted, the text will start at `0,0`.
+* `align` - 1 character, either `l` for left-to-right, `c` for centered, or `r` for right-to-left. This argument determines how the text will be drawn in relation to the `location`. If this argument is omitted, the text will be centered around its `location`.
+* `size` - 1 integer. This is the font size to use. If omitted, size `20` will be used.
+* `color` - 3 integers separated by commas. These represent the Red, Green, and Blue values of the color to use for the text, respectively. If omitted, this will default to `0,0,0` (black).
+* `font` - 1 integer. This should match the number in the filename of a Font file included with the Template. If omitted, this will default to the basic Raylib font included with the program.
 
 ### User Defined Layers
-stub
+To display any user-defined layers, just invoke the filename (without the `.png` extension).
+
+User Defined Layers can also take an optional argument:
+* `location` - 2 integers separated by a comma. This argument determines the position of the top left corner of the image. If omitted, the image will be drawn at `0,0`.
 
 ## Example Ordering
 With all of the above in mind, here is an example of what an `ordering.txt` file might look like:
 ```
-stub
+>l0
+
+>r0
+
+>r1
+:location=1280,0
+:mirror=x
+
+>l1
+
+>t0
+:location=282,50
+:size=72
+:font=0
+
+>t1
+:location=998,50
+:size=72
+:font=0
+
+>t4
+:location=282,50
+:size=72
+:font=0
+
+>t5
+:location=282,50
+:size=48
+:font=1
 ```
+
+And here is what a thumbnail generated with that `ordering.txt` looks like:
+
+![The output thumbnail](TODO)
 
 ***
 
