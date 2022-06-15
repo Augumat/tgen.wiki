@@ -93,16 +93,29 @@ Render Layers 0 and 1 (`r0` and `r1`) use the Fighter Render images of the curre
 
 `r0` refers to player 1, and `r1` refers to player 2.
 
-Additionally, you can specify the location to start drawing the Render using the `:location=` argument
+Render Layers can also take a number of optional arguments:
+* `location` - 2 integers separated by a comma. This argument determines the position of the top left corner of the Render (BEFORE any mirroring!). If omitted, the Render will be drawn at `0,0`.
+* `mirror` - Just one or two characters, the program will recognize any of `x`, `y`, or `xy`/`yx`. This argument tells the program to mirror this Render image over the listed axis or axes. If omitted, the program will not mirror the Render.
 
 ### Icon Layers
-stub
+Icon layers 0 and 1 (`i0` and `i1`) draw the Icon of a player's currently selected Fighter.
+(This Layer can also display multiple Icons per player, but this feature is currently unique to thumbnails generated using a [Batch File](https://github.com/Augumat/tgen/wiki/4-All-About-Batch-Generation).
+
+Just like with Render Layers, `i0` refers to player 1, and `i1` refers to player 2.
+
+
 
 ### Text Layers
 stub
 
 ### User Defined Layers
 stub
+
+## Example Ordering
+With all of the above in mind, here is an example of what an `ordering.txt` file might look like:
+```
+stub
+```
 
 ***
 
