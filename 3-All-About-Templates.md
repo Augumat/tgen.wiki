@@ -99,11 +99,16 @@ Render Layers can also take a number of optional arguments:
 
 ### Icon Layers
 Icon layers 0 and 1 (`i0` and `i1`) draw the Icon of a player's currently selected Fighter.
-(This Layer can also display multiple Icons per player, but this feature is currently unique to thumbnails generated using a [Batch File](https://github.com/Augumat/tgen/wiki/4-All-About-Batch-Generation).
 
 Just like with Render Layers, `i0` refers to player 1, and `i1` refers to player 2.
 
+This Layer can also display multiple Icons per player to indicate that they used multiple different Fighters during the set, but that feature is currently unique to thumbnails generated using a [Batch File](https://github.com/Augumat/tgen/wiki/4-All-About-Batch-Generation).
 
+Icon Layers can also take a number of optional arguments:
+* `location` - 2 integers separated by a comma. This argument determines the position of the top left corner of the Icon(s) (BEFORE any mirroring!). If omitted, the Icon(s) will be drawn at `0,0`.
+* `mirror` - Just one or two characters, the program will recognize any of `x`, `y`, or `xy`/`yx`. This argument tells the program to mirror this Render image over the listed axis or axes. If omitted, the program will not mirror the Render.
+* `direction` - 1 character, either `u` for up, `d` for down, `l` for left, and `r` for right. This makes lists of multiple icons grow in the specified direction instead of horizontally. If this argument is omitted, the icon list will grow to the right.
+* `padding` - 1 integer. This is the number of pixels to insert inbetween each icon when there are multiple icons to display. If omitted, this will default to 1.
 
 ### Text Layers
 stub
