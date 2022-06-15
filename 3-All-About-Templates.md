@@ -79,13 +79,12 @@ Read through [the next section](https://github.com/Augumat/tgen/wiki/3-All-About
 ***
 
 # Specifying the Draw Ordering
-`ordering.txt` TODO FINISH
-
-## Layers
-Each Layer is an image that is drawn on top of all of the previously drawn layers.
+`ordering.txt` consists of a list of Layers that are draws on top of each other in that order.
 
 Some Layers are built into the generator and can be invoked in the order given in `ordering.txt`, others are provided by the Template creator.
+e.g. backdrops, overlays, logos, etc.
 
+## Layers
 When using any of the additional arguments that Layers can take they can be provided in any order.
 
 Below is a list of each type of Layer that can be used:
