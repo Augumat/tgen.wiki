@@ -35,10 +35,10 @@ corename
 \ fighters
     \ fightername1
         \ costumes.txt
+        \ r0.png
+        \ i0.png
         \ r1.png
         \ i1.png
-        \ r2.png
-        \ i2.png
         \ ...
     \ fightername2
     \ ...
