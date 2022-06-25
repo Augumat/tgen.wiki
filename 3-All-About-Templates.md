@@ -1,7 +1,7 @@
 # Overview
 Templates describe how the program should arrange and manipulate the match information from the generator and images from the selected Core to generate a thumbnail image.
 
-**All images used for Template Layers must be PNGs for quality reasons.**
+**All images used for Layers and Masks must be PNGs.**
 
 ***
 
@@ -22,8 +22,9 @@ There are only 3 different file naming schemes for Templates:
 * `manifest.txt` and `ordering.txt` are special files and must always have those exact names, since that is how the program identifies them.
 * Font files should always consist of a prefix `f` and a unique number to identify the Font with.
 * Layer files should always consist of a prefix `l` and a unique number to identify the Layer with.
+* Mask files should always consist of a prefix `m` and a unique number to identify the Mask with.
 
-The identifying numbers used for Fonts and Layers should start at 0 and count up without skipping any entries.
+The identifying numbers used for Fonts, Layers, and Masks should start at 0 and count up without skipping any entries.
 
 ***
 
@@ -36,11 +37,14 @@ templatename
 \ l0.png
 \ l1.png
 \ ...
+\ m0.png
+\ m1.png
+\ ...
 \ manifest.txt
 \ ordering.txt
 ```
 
-All Layer and Font files should be placed in the main folder together.
+All Font, Layer, and Mask files should be placed in the main folder together.
 
 ## Manifest
 The `manifest.txt` file in the main folder should contain the full name of the Template (this would usually just be the name of the event that it was made for) followed by a `>` and two numbers representing the width and height of the output thumbnail separated by a lowercase `x`.
@@ -127,10 +131,17 @@ Text Layers can also take a number of optional arguments:
 * `color` - 3 integers separated by commas. These represent the Red, Green, and Blue values of the color to use for the text, respectively. If omitted, this will default to `0,0,0` (black).
 * `font` - 1 integer. This should match the number in the filename of a Font file included with the Template. If omitted, this will default to the basic Raylib font included with the program.
 
-### User Defined Layers
+### Custom Layers
 To display any user-defined layers, just invoke the filename (without the `.png` extension).
 
 User Defined Layers can also take an optional argument:
+* `location` - 2 integers separated by a comma. This argument determines the position of the top left corner of the image. If omitted, the image will be drawn at `0,0`.
+
+### Mask Layers
+Mask Layers are 
+TODO FINISH
+
+Mask Layers can also take an optional argument:
 * `location` - 2 integers separated by a comma. This argument determines the position of the top left corner of the image. If omitted, the image will be drawn at `0,0`.
 
 ## Example Ordering
