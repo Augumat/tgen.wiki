@@ -1,6 +1,11 @@
-test
+# Creating a Core
+Coming soon!
 
-<p align="center">
-<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/dQw4w9WgXcQ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+# Creating a Basic Template
+Coming soon!
 
-test
+# Creating an Advanced Template
+Coming soon!
+
+# Writing a Batch File
+Coming soon!
