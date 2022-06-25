@@ -138,11 +138,11 @@ User Defined Layers can also take an optional argument:
 * `location` - 2 integers separated by a comma. This argument determines the position of the top left corner of the image. If omitted, the image will be drawn at `0,0`.
 
 ### Mask Layers
-Mask Layers are 
+Mask Layers use a grayscale [mask](https://en.wikipedia.org/wiki/Mask_(computing)#Image_masks) to 
 TODO FINISH
 
 Mask Layers can also take an optional argument:
-* `location` - 2 integers separated by a comma. This argument determines the position of the top left corner of the image. If omitted, the image will be drawn at `0,0`.
+* `location` - 2 integers separated by a comma. This argument determines the position of the top left corner of where the mask will be applied. If omitted, the position will default to `0,0`.
 
 ## Example Ordering
 With all of the above in mind, here is an example of what an `ordering.txt` file might look like:
