@@ -11,6 +11,8 @@ Everything is labeled and sectioned off in what I hope is a fairly intuitive man
 
 4. [All About Batch Generation](https://github.com/Augumat/tgen/wiki/4-All-About-Batch-Generation)
 
+5. [Video Walkthroughs](https://github.com/Augumat/tgen/wiki/5-Video-Walkthroughs)
+
 If you ever ...
 - encounter any bugs
 - are confused by any of the explanations on this wiki
