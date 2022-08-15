@@ -21,7 +21,7 @@ e.g. `Smash Ultimate` -> `smashultimate` or `Mr. Game & Watch` -> `mrgamewatch`.
 
 There are only 3 different file naming schemes for Cores:
 
-* special files like `manifest.txt` and `costumes.txt` must always have that exact name, since that is how the program identifies them.
+* special files like `manifest.txt` and `namelist.txt` must always have that exact name, since that is how the program identifies them.
 * Render files should always consist of a prefix `r` and a unique number to identify the Render with.
 * Icon files should always consist of a prefix `i` and the same number as the Render that the Icon represents.
 
@@ -34,7 +34,7 @@ The identifying numbers used for Renders and Icons should start at 0 and count u
 corename
 \ fighters
     \ fightername1
-        \ costumes.txt
+        \ namelist.txt
         \ r0.png
         \ i0.png
         \ r1.png
@@ -54,9 +54,9 @@ The `manifest.txt` file in the outermost folder should just contain the full nam
 
 ## Fighter Folders
 Every folder inside of the `fighters` folder represents one playable Fighter that either of the competing players could select.
-The display name for each Fighter is defined in `costumes.txt`, which we will go over later in the [costumes](https://github.com/Augumat/tgen/wiki/2-All-About-Cores#costumes-file) section.
+The display name for each Fighter is defined in `namelist.txt`, which we will go over later in the [namelist](https://github.com/Augumat/tgen/wiki/2-All-About-Cores#namelist-file) section.
 
-Each Fighter folder contains all of the Renders and Icons for that Fighter's Costumes and a text file called `costumes.txt`.
+Each Fighter folder contains all of the Renders and Icons for that Fighter's Costumes and a text file called `namelist.txt`.
 
 ### Render Files
 Renders are the large-form images of each Fighter that are displayed on either side of the thumbnail, usually with one mirrored so it faces the other.
@@ -77,7 +77,7 @@ Click [here](https://github.com/Augumat/tgen/wiki/3-All-About-Templates#icon-lay
 
 If you plan to use Icon layers in your Templates and want to use Fighter icons larger than 32x32 pixels, make sure to use a higher resolution for any included Icon files to avoid ugly upscaling artifacts when the Icons are drawn.
 
-### Costumes File
+### Namelist File
 The `namelist.txt` file contains the display names for each different Costume.
 Each line should contain a single name, with the first line corresponding to Costume 0, the second Costume 1, etc. These names **can** contain special characters and spaces unlike their simplified names used for the folders.
 
