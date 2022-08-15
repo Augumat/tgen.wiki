@@ -78,12 +78,12 @@ Click [here](https://github.com/Augumat/tgen/wiki/3-All-About-Templates#icon-lay
 If you plan to use Icon layers in your Templates and want to use Fighter icons larger than 32x32 pixels, make sure to use a higher resolution for any included Icon files to avoid ugly upscaling artifacts when the Icons are drawn.
 
 ### Costumes File
-The `costumes.txt` file contains the display names for each different Costume.
+The `namelist.txt` file contains the display names for each different Costume.
 Each line should contain a single name, with the first line corresponding to Costume 0, the second Costume 1, etc. These names **can** contain special characters and spaces unlike their simplified names used for the folders.
 
 The first Costume (the one associated with the number 0) will be used as the default name and appearance for the Fighter.
 
-Here's an example of what a Fighter folder and its `costumes.txt` file would look like:
+Here's an example of what a Fighter folder and its `namelist.txt` file would look like:
 
 ![Example of a Fighter Folder for Bowser Junior](https://github.com/Augumat/tgen/blob/master/wiki/example_fighter_folder.PNG)
 ```
